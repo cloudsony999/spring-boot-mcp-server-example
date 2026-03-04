@@ -1,0 +1,8 @@
+2026-03-04T12:13:32.153+05:30  INFO 4520 --- [mcp-shopping-list] [main] c.s.m.McpShoppingListApplicationTests    : Starting McpShoppingListApplicationTests using Java 25 with PID 4520 (started by USER in D:\1st\spring-boot-mcp-server-example)
+2026-03-04T12:13:32.155+05:30  INFO 4520 --- [mcp-shopping-list] [main] c.s.m.McpShoppingListApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-03-04T12:13:32.767+05:30  INFO 4520 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2026-03-04T12:13:32.768+05:30  INFO 4520 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2026-03-04T12:13:32.769+05:30  INFO 4520 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2026-03-04T12:13:32.769+05:30  INFO 4520 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2026-03-04T12:13:32.770+05:30  INFO 4520 --- [mcp-shopping-list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2026-03-04T12:13:32.907+05:30  INFO 4520 --- [mcp-shopping-list] [main] c.s.m.McpShoppingListApplicationTests    : Started McpShoppingListApplicationTests in 1.017 seconds (process running for 1.792)
